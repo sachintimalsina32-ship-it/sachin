@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Booking Form</title>
+  <link rel="stylesheet" href="styles2.css" />
+</head>
+<body>
+
+    <section class="section__container booking__section" id="booking">
+        <h2 class="section__header">Book Your Trip</h2>
+        <p class="section__description">Fill out the form below to book your next adventure with Skywings.</p>
+        
+        <form class="booking__form" id="bookingForm">
+          <!-- User Name -->
+          <div class="form__group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required />
+          </div>
+      
+          <!-- Email -->
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required />
+          </div>
+      
+          <!-- Destination -->
+          <div class="form__group">
+            <label for="destination">Destination</label>
+            <select id="destination" required>
+              <option value="">Select destination</option>
+              <option value="paris">Paris</option>
+              <option value="bali">Bali</option>
+              <option value="new-york">New York</option>
+              <option value="tokyo">Tokyo</option>
+            </select>
+          </div>
+      
+          <!-- Date -->
+          <div class="form__group">
+            <label for="date">Travel Date</label>
+            <input type="date" id="date" required />
+          </div>
+      
+          <!-- Submit -->
+          <button type="submit" class="btn">Book Now</button>
+        </form>
+      
+        <!-- Confirmation message -->
+        <p id="confirmationMessage" class="booking__confirmation"></p>
+      </section>
+      
+
+</body>
+</html>

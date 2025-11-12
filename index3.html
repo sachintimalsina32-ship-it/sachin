@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style3.css" />
+</head>
+<body>
+
+  <section class="signup__section">
+    <form class="signup__form" id="signupForm">
+      <h2>Create an Account</h2>
+
+      <div class="form__group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter username" required />
+      </div>
+
+      <div class="form__group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter email" required />
+      </div>
+
+      <div class="form__group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required />
+      </div>
+
+      <div class="form__group">
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" placeholder="Confirm password" required />
+      </div>
+
+      <button type="submit" class="btn">Sign Up</button>
+
+      <p id="signupMessage" class="signup__message"></p>
+    </form>
+  </section>
+
+  <form class="signup__form" id="signupForm" method="POST" action="http://localhost/skywings/signup.php">
+
+
+</body>
+</html>
